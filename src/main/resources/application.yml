@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: sqs-demo
+
+  cloud:
+    aws:
+      region:
+        static: ap-south-1
+      credentials:
+        access-key:
+        secret-key:
+      sqs:
+        endpoint:
